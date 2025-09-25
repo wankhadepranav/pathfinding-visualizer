@@ -1,0 +1,14 @@
+//pointer arithmetic
+//a pointer can be incremented to point to the next memory locatio of that type'
+ #include<stdio.h>
+ int main(){
+ int i=34;
+ int *ptr=&i;
+ printf("The value of ptr is %u\n",ptr);
+ ptr=ptr+1;
+ // ptr++;
+ printf("The value of ptr is %u\n",ptr);
+
+ return 0;
+
+ }
